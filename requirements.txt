@@ -1,0 +1,10 @@
+fitz
+transformers 
+pymupdf
+sentence-transformers
+scikit-learn
+pillow
+torch
+nltk
+pdf2image
+pytesseract
